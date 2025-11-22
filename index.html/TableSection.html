@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Furniture Website Table Section Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../style.css/TableSection.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg py-1 shadow-sm">
+        <div class="container-fluid">
+
+            <!-- Brand Logo Left -->
+            <a class="navbar-brand d-flex align-items-center ms-4" href="#">
+                <img src="../Images/Brand Logo.png" width="80" height="80" class="rounded-circle shadow-sm" alt="Logo">
+            </a>
+
+            <!-- Toggler (Mobile Button) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Nav Links (Collapse for Mobile) -->
+            <div class="collapse navbar-collapse mx-auto text-center" id="navbarNav">
+                <div class="navbar-nav gap-4 mx-auto">
+                    <a class="nav-link fw-semibold" href="Home.html">Home</a>
+                    <a class="nav-link fw-semibold" href="Blog.html">Blog</a>
+                    <a class="nav-link fw-semibold" href="Gallery.html">Gallery</a>
+                    <a class="nav-link fw-semibold" href="Categories.html">Categories</a>
+                    <a class="nav-link fw-semibold" href="Aboutus.html">About Us</a>
+                    <a class="nav-link fw-semibold" href="Contact.html">Contact</a>
+                </div>
+            </div>
+
+            <!-- Right Side Icons + Profile Dropdown -->
+            <div class="d-flex align-items-center gap-4 me-5">
+
+                <!-- Styled Icons -->
+                <!-- Bell Icon Trigger -->
+                <div class="icon-wrapper" id="bellPopover" data-bs-toggle="popover" data-bs-placement="bottom"
+                    data-bs-html="true" data-bs-custom-class="custom-popover" data-bs-content='<button type="button" class="btn-close float-end close-popover"></button>
+                    <p class="mt-2 mb-1">Notification: Dinning chair</p>
+                    <p class="my-1">Style your space, without the wait - new arrivals are in!"Your dream sofa is just a click away." </p>
+                    <p class="my-1">"Limited-Time Offer: 20% Off All Living Room Sets!"</p>
+                    <p class="my-1">"Fresh Designs. Timeless Comfort."</p>
+                    <p class="mt-1">"Back in Stock: Bestselling pieces you have been waiting for."</p>'>
+                    <i class="bi bi-bell fs-4"></i>
+                </div>
+                <a href="Cart.html" class="icon-wrapper">
+                    <i class="bi bi-cart2 fs-4"></i>
+                </a>
+                <a href="Wishlist.html" class="icon-wrapper">
+                    <i class="bi bi-suit-heart fs-4"></i>
+                </a>
+                <!-- Profile Dropdown -->
+                <div class="dropdown">
+                    <img src="../Images/NavbarProfile.png" class="rounded-circle dropdown-toggle" width="55" height="55"
+                        role="button" data-bs-toggle="dropdown" aria-expanded="false">
+
+                    <ul class="dropdown-menu dropdown-menu-end shadow p-3 fs-5">
+                        <li>
+                            <h4 class="dropdown-header fw-semibold text-dark">My Account</h4>
+                        </li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="PersonalInformation.html">
+                                Personal Information
+                            </a></li>
+
+                        <li><a class="dropdown-item" href="MyOrder.html">
+                                My Order
+                            </a></li>
+
+                        <li><a class="dropdown-item" href="PasswordManager.html">
+                                Password Manager
+                            </a></li>
+
+                        <li><a class="dropdown-item" href="Logout.html">
+                                Logout
+                            </a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 mb-4 text-center">
+        <h2 class="fw-semibold">Teak Coffee Table Section</h2>
+    </div>
+
+    <div class="container mt-5">
+        <div class="row mt-5 g-4 justify-content-center">
+            <!-- ===== CARD 1 ===== -->
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+                    <!-- Wishlist Icon -->
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <!-- Product Image -->
+                    <div class="image-box">
+                        <img src="../Images/CoffeeTable.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <!-- Title -->
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <!-- Description -->
+                    <p class="text-muted small">
+                        Crafted from solid teak wood, this coffee table adds timeless charm to your living room.
+                    </p>
+                    <!-- Price -->
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <!-- Buttons -->
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <!-- Rating -->
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <div class="image-box">
+                        <img src="../Images/Cart image2.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <p class="text-muted small">Crafted from solid teak wood, this coffee table adds timeless charm to
+                        your living room.</p>
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <div class="image-box">
+                        <img src="../Images/Outdoor coffee table.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <p class="text-muted small">Crafted from solid teak wood, this coffee table adds timeless charm to
+                        your living room.</p>
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-5">
+        <div class="row mt-5 g-4 justify-content-center">
+            <!-- ===== CARD 1 ===== -->
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+
+                    <!-- Wishlist Icon -->
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <!-- Product Image -->
+                    <div class="image-box">
+                        <img src="../Images/Table image1.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <!-- Title -->
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <!-- Description -->
+                    <p class="text-muted small">
+                        Crafted from solid teak wood, this coffee table adds timeless charm to your living room.
+                    </p>
+                    <!-- Price -->
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <!-- Buttons -->
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <!-- Rating -->
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <div class="image-box">
+                        <img src="../Images/Table image2.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <p class="text-muted small">Crafted from solid teak wood, this coffee table adds timeless charm to
+                        your living room.</p>
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <div class="image-box">
+                        <img src="../Images/Table image3.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <p class="text-muted small">Crafted from solid teak wood, this coffee table adds timeless charm to
+                        your living room.</p>
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5 mb-5">
+        <div class="row mt-5 g-4 justify-content-center">
+            <!-- ===== CARD 1 ===== -->
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+
+                    <!-- Wishlist Icon -->
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <!-- Product Image -->
+                    <div class="image-box">
+                        <img src="../Images/Table image4.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <!-- Title -->
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <!-- Description -->
+                    <p class="text-muted small">
+                        Crafted from solid teak wood, this coffee table adds timeless charm to your living room.
+                    </p>
+                    <!-- Price -->
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <!-- Buttons -->
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <!-- Rating -->
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <div class="image-box">
+                        <img src="../Images/Table image5.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <p class="text-muted small">Crafted from solid teak wood, this coffee table adds timeless charm to
+                        your living room.</p>
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-5 col-sm-6 col-10">
+                <div class="product-card px-3 py-1 shadow-sm position-relative">
+                    <span class="wishlist-icon position-absolute top-0 end-0 m-3">
+                        <i class="bi bi-heart"></i>
+                    </span>
+                    <div class="image-box">
+                        <img src="../Images/Outdoor coffee table.png" class="img-fluid product-img" alt="Product image">
+                    </div>
+                    <h5 class="mt-4 fw-semibold">Teak Coffee Table</h5>
+                    <p class="text-muted small">Crafted from solid teak wood, this coffee table adds timeless charm to
+                        your living room.</p>
+                    <h6 class="text-warning fw-bold">Rs.8000</h6>
+                    <div class="d-flex align-items-center justify-content-between mt-3">
+                        <button class="btn px-4 rounded-pill fw-bold" style="background-color: #ff8a00;">Shop
+                            now</button>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-cart-fill fs-6 me-2"></i> Add
+                        </div>
+                    </div>
+                    <p class="mt-0 text-end" style="color: #ff8a00; font-size: 14px;">★★★★★</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-section py-5 mt-0">
+        <div class="container">
+            <div class="row g-5">
+
+                <!-- COLUMN 1 : -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <div class="d-flex flex-column">
+                        <img src="../Images/Footer logo1.png" alt="Logo" class="footer-logo1">
+                        <img src="../Images/Footer logo2.png" alt="Logo" class="footer-logo2">
+                    </div>
+                </div>
+
+                <!-- COLUMN 2 : -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h5 class="footer-title mb-3">About Us</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-3"><a href="#">Who We Are</a></li>
+                        <li class="mb-3"><a href="#">Our Mission</a></li>
+                        <li class="mb-3"><a href="#">How It Works</a></li>
+                        <li class="mb-3"><a href="#">Success Stories</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMN 3 : -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h5 class="footer-title mb-3">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li class="mb-2"><a href="#">Browse</a></li>
+                        <li class="mb-2"><a href="#">Products</a></li>
+                        <li class="mb-2"><a href="#">Services</a></li>
+                        <li class="mb-2"><a href="#">FAQs</a></li>
+                        <li class="mb-2"><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMN 4 : -->
+                <div class="col-6 col-md-3 col-lg-3">
+                    <h5 class="footer-title mb-3">Contact & Social</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">123, Salik Street, Chennai, TN</a></li>
+                        <li><a href="#">+91-7867980-688</a></li>
+                        <li class="mb-4 mt-0"><a href="#">furn@furniturecasino.com</a></li>
+                    </ul>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">&copy; 2025 Furniture casino.All rights reserved.</a></li>
+                        <li class="fw-semibold"><a href="#">Terms & Conditions | Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- COLUMN 5 : -->
+                <div class="col-12 col-md-12 col-lg-3">
+                    <h5 class="footer-title">Follow Us On:</h5>
+                    <div class="d-flex flex-wrap gap-3 mt-2">
+                        <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-google"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="../script.js/TableSection.js"></script>
+</body>
+
+</html>
